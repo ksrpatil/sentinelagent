@@ -185,6 +185,31 @@ def run_robustness():
         "dst": "replay_agent", "scope": ["read_records"], "intent": "replay"})
     check("Delegate from revoked token", True, resp, code)
 
+    # SNCS revision: expired tokens must be rejected at execution (P6/P7),
+    # not only at delegation (C5). Tokens are issued with the clock shifted
+    # back 2 hours, so they carry a valid signature but expired 1 hour ago.
+    from unittest import mock
+    real_time = das_mod.time.time
+    with mock.patch.object(das_mod.time, "time", lambda: real_time() - 7200):
+        expired_root = das_mod._das.issue_root_token("user_e", "agent_e",
+            scope, manifest, output_schema, policy, "test expiry")
+        expired_child, _ = das_mod._das.delegate(expired_root.token_id, "agent_e2",
+            {"read_records"}, "test")
+    resp, code = http_post("/check_api", {"token_id": expired_child.token_id,
+        "method": "GET", "endpoint": "/api/records/query"})
+    check("Expired token API call", True, resp, code)
+
+    resp, code = http_post("/check_output", {"token_id": expired_child.token_id, "tags": ["record_data"]})
+    check("Expired token output check", True, resp, code)
+
+    resp, code = http_post("/delegate", {"parent_token_id": expired_root.token_id,
+        "dst": "late_agent", "scope": ["read_records"], "intent": "late"})
+    check("Delegate from expired token", True, resp, code)
+
+    resp, code = http_post("/check_api", {"token_id": child.token_id,
+        "method": "GET", "endpoint": "/api/records/query"})
+    check("Unexpired token, same call (control)", False, resp, code)
+
     # --- Test Suite 5: Chain Depth Stress Test ---
     print("\n--- 5. Chain Depth Stress Test ---")
     depth_latencies = []

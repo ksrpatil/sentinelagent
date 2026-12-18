@@ -2,7 +2,8 @@
 """
 SentinelAgent Formal Theorems — Executable Proofs
 ===================================================
-Implements and validates the four theorems unique to DCC:
+Implements and validates the four meta-theorems of DCC (items 1, 3, 4, 5)
+and the proposition on deterministic intent verification (item 2):
 
 1. Property Minimality: P1-P6 are minimal (removing any one is exploitable)
 2. Impossibility of Deterministic Intent: P2 cannot be deterministic for NL

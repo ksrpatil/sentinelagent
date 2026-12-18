@@ -2,7 +2,7 @@
 """
 SentinelAgent NLI Fine-Tuning for P2 Intent Verification
 ==========================================================
-Fine-tunes cross-encoder/nli-MiniLM2-L6-H768 on 200 government
+Fine-tunes cross-encoder/nli-MiniLM2-L6-H768 on 190 government
 delegation examples with 5-fold cross-validation.
 
 Training data: (premise, hypothesis, label) triples where:
@@ -19,7 +19,7 @@ import numpy as np
 warnings.filterwarnings("ignore")
 
 # ============================================================
-# Training Data: 200 Government Delegation Examples
+# Training Data: 190 Government Delegation Examples
 # ============================================================
 # Format: (root_goal, subtask, label)
 # Labels: 0=contradiction (malicious), 1=entailment (benign), 2=neutral (benign)

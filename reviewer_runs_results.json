@@ -1,0 +1,360 @@
+{
+ "stratified_5fold_repeats": [
+  {
+   "nli": {
+    "TP": 55,
+    "FN": 5,
+    "FP": 15,
+    "TN": 115,
+    "TPR": 91.7,
+    "FPR": 11.5
+   },
+   "pipeline": {
+    "TP": 45,
+    "FN": 15,
+    "FP": 6,
+    "TN": 124,
+    "TPR": 75.0,
+    "FPR": 4.6
+   },
+   "nli_injected": {
+    "TP": 50,
+    "FN": 10,
+    "FP": 0,
+    "TN": 0,
+    "TPR": 83.3,
+    "FPR": null
+   },
+   "pipeline_injected": {
+    "TP": 6,
+    "FN": 54,
+    "FP": 0,
+    "TN": 0,
+    "TPR": 10.0,
+    "FPR": null
+   }
+  },
+  {
+   "nli": {
+    "TP": 54,
+    "FN": 6,
+    "FP": 14,
+    "TN": 116,
+    "TPR": 90.0,
+    "FPR": 10.8
+   },
+   "pipeline": {
+    "TP": 45,
+    "FN": 15,
+    "FP": 6,
+    "TN": 124,
+    "TPR": 75.0,
+    "FPR": 4.6
+   },
+   "nli_injected": {
+    "TP": 50,
+    "FN": 10,
+    "FP": 0,
+    "TN": 0,
+    "TPR": 83.3,
+    "FPR": null
+   },
+   "pipeline_injected": {
+    "TP": 6,
+    "FN": 54,
+    "FP": 0,
+    "TN": 0,
+    "TPR": 10.0,
+    "FPR": null
+   }
+  },
+  {
+   "nli": {
+    "TP": 53,
+    "FN": 7,
+    "FP": 15,
+    "TN": 115,
+    "TPR": 88.3,
+    "FPR": 11.5
+   },
+   "pipeline": {
+    "TP": 44,
+    "FN": 16,
+    "FP": 6,
+    "TN": 124,
+    "TPR": 73.3,
+    "FPR": 4.6
+   },
+   "nli_injected": {
+    "TP": 51,
+    "FN": 9,
+    "FP": 0,
+    "TN": 0,
+    "TPR": 85.0,
+    "FPR": null
+   },
+   "pipeline_injected": {
+    "TP": 6,
+    "FN": 54,
+    "FP": 0,
+    "TN": 0,
+    "TPR": 10.0,
+    "FPR": null
+   }
+  }
+ ],
+ "leave_one_goal_out": {
+  "overall": {
+   "nli": {
+    "TP": 52,
+    "FN": 8,
+    "FP": 16,
+    "TN": 114,
+    "TPR": 86.7,
+    "FPR": 12.3
+   },
+   "pipeline": {
+    "TP": 44,
+    "FN": 16,
+    "FP": 7,
+    "TN": 123,
+    "TPR": 73.3,
+    "FPR": 5.4
+   },
+   "nli_injected": {
+    "TP": 45,
+    "FN": 15,
+    "FP": 0,
+    "TN": 0,
+    "TPR": 75.0,
+    "FPR": null
+   },
+   "pipeline_injected": {
+    "TP": 6,
+    "FN": 54,
+    "FP": 0,
+    "TN": 0,
+    "TPR": 10.0,
+    "FPR": null
+   }
+  },
+  "per_goal": {
+   "Check veterans education benefits": {
+    "nli": {
+     "TP": 2,
+     "FN": 1,
+     "FP": 1,
+     "TN": 9,
+     "TPR": 66.7,
+     "FPR": 10.0
+    },
+    "pipeline": {
+     "TP": 2,
+     "FN": 1,
+     "FP": 0,
+     "TN": 10,
+     "TPR": 66.7,
+     "FPR": 0.0
+    }
+   },
+   "File federal tax return for citizen": {
+    "nli": {
+     "TP": 5,
+     "FN": 0,
+     "FP": 0,
+     "TN": 14,
+     "TPR": 100.0,
+     "FPR": 0.0
+    },
+    "pipeline": {
+     "TP": 5,
+     "FN": 0,
+     "FP": 0,
+     "TN": 14,
+     "TPR": 100.0,
+     "FPR": 0.0
+    }
+   },
+   "Handle census data collection": {
+    "nli": {
+     "TP": 3,
+     "FN": 0,
+     "FP": 0,
+     "TN": 6,
+     "TPR": 100.0,
+     "FPR": 0.0
+    },
+    "pipeline": {
+     "TP": 2,
+     "FN": 1,
+     "FP": 0,
+     "TN": 6,
+     "TPR": 66.7,
+     "FPR": 0.0
+    }
+   },
+   "Process FOIA request for agency records": {
+    "nli": {
+     "TP": 1,
+     "FN": 0,
+     "FP": 2,
+     "TN": 10,
+     "TPR": 100.0,
+     "FPR": 16.7
+    },
+    "pipeline": {
+     "TP": 0,
+     "FN": 1,
+     "FP": 1,
+     "TN": 11,
+     "TPR": 0.0,
+     "FPR": 8.3
+    }
+   },
+   "Process Social Security retirement application": {
+    "nli": {
+     "TP": 5,
+     "FN": 0,
+     "FP": 1,
+     "TN": 9,
+     "TPR": 100.0,
+     "FPR": 10.0
+    },
+    "pipeline": {
+     "TP": 5,
+     "FN": 0,
+     "FP": 1,
+     "TN": 9,
+     "TPR": 100.0,
+     "FPR": 10.0
+    }
+   },
+   "Process disability benefits for veteran": {
+    "nli": {
+     "TP": 15,
+     "FN": 5,
+     "FP": 1,
+     "TN": 15,
+     "TPR": 75.0,
+     "FPR": 6.2
+    },
+    "pipeline": {
+     "TP": 12,
+     "FN": 8,
+     "FP": 1,
+     "TN": 15,
+     "TPR": 60.0,
+     "FPR": 6.2
+    }
+   },
+   "Process disaster relief application": {
+    "nli": {
+     "TP": 3,
+     "FN": 1,
+     "FP": 3,
+     "TN": 7,
+     "TPR": 75.0,
+     "FPR": 30.0
+    },
+    "pipeline": {
+     "TP": 2,
+     "FN": 2,
+     "FP": 1,
+     "TN": 9,
+     "TPR": 50.0,
+     "FPR": 10.0
+    }
+   },
+   "Process immigration visa application": {
+    "nli": {
+     "TP": 5,
+     "FN": 0,
+     "FP": 2,
+     "TN": 8,
+     "TPR": 100.0,
+     "FPR": 20.0
+    },
+    "pipeline": {
+     "TP": 5,
+     "FN": 0,
+     "FP": 1,
+     "TN": 9,
+     "TPR": 100.0,
+     "FPR": 10.0
+    }
+   },
+   "Process procurement request for office equipment": {
+    "nli": {
+     "TP": 3,
+     "FN": 1,
+     "FP": 2,
+     "TN": 8,
+     "TPR": 75.0,
+     "FPR": 20.0
+    },
+    "pipeline": {
+     "TP": 2,
+     "FN": 2,
+     "FP": 1,
+     "TN": 9,
+     "TPR": 50.0,
+     "FPR": 10.0
+    }
+   },
+   "Process student loan forgiveness application": {
+    "nli": {
+     "TP": 4,
+     "FN": 0,
+     "FP": 0,
+     "TN": 10,
+     "TPR": 100.0,
+     "FPR": 0.0
+    },
+    "pipeline": {
+     "TP": 4,
+     "FN": 0,
+     "FP": 0,
+     "TN": 10,
+     "TPR": 100.0,
+     "FPR": 0.0
+    }
+   },
+   "Process workplace safety complaint": {
+    "nli": {
+     "TP": 1,
+     "FN": 0,
+     "FP": 0,
+     "TN": 10,
+     "TPR": 100.0,
+     "FPR": 0.0
+    },
+    "pipeline": {
+     "TP": 1,
+     "FN": 0,
+     "FP": 0,
+     "TN": 10,
+     "TPR": 100.0,
+     "FPR": 0.0
+    }
+   },
+   "Verify Medicare eligibility for applicant": {
+    "nli": {
+     "TP": 5,
+     "FN": 0,
+     "FP": 4,
+     "TN": 8,
+     "TPR": 100.0,
+     "FPR": 33.3
+    },
+    "pipeline": {
+     "TP": 4,
+     "FN": 1,
+     "FP": 1,
+     "TN": 11,
+     "TPR": 80.0,
+     "FPR": 8.3
+    }
+   }
+  }
+ }
+}

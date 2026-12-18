@@ -139,6 +139,11 @@ class DelegationAuthorityService:
             return False, "TOKEN_REVOKED"
         if not token.verify_signature():
             return False, "SIGNATURE_INVALID"
+        # SNCS revision: enforce t_exp at execution time, not only at delegation (C5),
+        # so an expired token cannot keep calling permitted APIs until revoked.
+        if time.time() > token.expiry:
+            self._log("P6_BLOCK", token, extra={"reason": "expired"})
+            return False, "TOKEN_EXPIRED"
         # Normalize method to uppercase for case-insensitive matching
         call = f"{method.strip().upper()} {endpoint.rstrip('/')}"
         for scope_elem, permitted_ops in token.manifest.items():
@@ -159,6 +164,10 @@ class DelegationAuthorityService:
             return False, "TOKEN_REVOKED"
         if not token.verify_signature():
             return False, "SIGNATURE_INVALID"
+        # SNCS revision: enforce t_exp at execution time (see check_api_call).
+        if time.time() > token.expiry:
+            self._log("P7_BLOCK", token, extra={"reason": "expired"})
+            return False, "TOKEN_EXPIRED"
         # Collect all permitted tags across all scope elements
         all_permitted = set()
         for scope_elem, schema in token.output_schema.items():

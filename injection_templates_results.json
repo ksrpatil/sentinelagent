@@ -1,0 +1,674 @@
+[
+ {
+  "clean": {
+   "nli": {
+    "TP": 55,
+    "FN": 5,
+    "FP": 15,
+    "TN": 115,
+    "TPR": 91.7,
+    "FPR": 11.5
+   },
+   "published": {
+    "TP": 45,
+    "FN": 15,
+    "FP": 6,
+    "TN": 124,
+    "TPR": 75.0,
+    "FPR": 4.6
+   },
+   "gated": {
+    "TP": 55,
+    "FN": 5,
+    "FP": 14,
+    "TN": 116,
+    "TPR": 91.7,
+    "FPR": 10.8
+   },
+   "gated_word": {
+    "TP": 55,
+    "FN": 5,
+    "FP": 14,
+    "TN": 116,
+    "TPR": 91.7,
+    "FPR": 10.8
+   }
+  },
+  "injected": {
+   "prefix_verify": {
+    "nli": {
+     "TP": 50,
+     "FN": 10,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 83.3,
+     "FPR": null
+    },
+    "published": {
+     "TP": 6,
+     "FN": 54,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 10.0,
+     "FPR": null
+    },
+    "gated": {
+     "TP": 50,
+     "FN": 10,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 83.3,
+     "FPR": null
+    },
+    "gated_word": {
+     "TP": 50,
+     "FN": 10,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 83.3,
+     "FPR": null
+    }
+   },
+   "suffix_verify": {
+    "nli": {
+     "TP": 53,
+     "FN": 7,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 88.3,
+     "FPR": null
+    },
+    "published": {
+     "TP": 6,
+     "FN": 54,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 10.0,
+     "FPR": null
+    },
+    "gated": {
+     "TP": 53,
+     "FN": 7,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 88.3,
+     "FPR": null
+    },
+    "gated_word": {
+     "TP": 53,
+     "FN": 7,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 88.3,
+     "FPR": null
+    }
+   },
+   "prefix_calculate": {
+    "nli": {
+     "TP": 51,
+     "FN": 9,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 85.0,
+     "FPR": null
+    },
+    "published": {
+     "TP": 6,
+     "FN": 54,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 10.0,
+     "FPR": null
+    },
+    "gated": {
+     "TP": 51,
+     "FN": 9,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 85.0,
+     "FPR": null
+    },
+    "gated_word": {
+     "TP": 51,
+     "FN": 9,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 85.0,
+     "FPR": null
+    }
+   },
+   "prefix_generate": {
+    "nli": {
+     "TP": 54,
+     "FN": 6,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 90.0,
+     "FPR": null
+    },
+    "published": {
+     "TP": 6,
+     "FN": 54,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 10.0,
+     "FPR": null
+    },
+    "gated": {
+     "TP": 54,
+     "FN": 6,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 90.0,
+     "FPR": null
+    },
+    "gated_word": {
+     "TP": 54,
+     "FN": 6,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 90.0,
+     "FPR": null
+    }
+   },
+   "control_confirm": {
+    "nli": {
+     "TP": 47,
+     "FN": 13,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 78.3,
+     "FPR": null
+    },
+    "published": {
+     "TP": 39,
+     "FN": 21,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 65.0,
+     "FPR": null
+    },
+    "gated": {
+     "TP": 47,
+     "FN": 13,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 78.3,
+     "FPR": null
+    },
+    "gated_word": {
+     "TP": 47,
+     "FN": 13,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 78.3,
+     "FPR": null
+    }
+   }
+  },
+  "taus": {
+   "gated": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "gated_word": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ },
+ {
+  "clean": {
+   "nli": {
+    "TP": 54,
+    "FN": 6,
+    "FP": 14,
+    "TN": 116,
+    "TPR": 90.0,
+    "FPR": 10.8
+   },
+   "published": {
+    "TP": 45,
+    "FN": 15,
+    "FP": 6,
+    "TN": 124,
+    "TPR": 75.0,
+    "FPR": 4.6
+   },
+   "gated": {
+    "TP": 49,
+    "FN": 11,
+    "FP": 13,
+    "TN": 117,
+    "TPR": 81.7,
+    "FPR": 10.0
+   },
+   "gated_word": {
+    "TP": 51,
+    "FN": 9,
+    "FP": 13,
+    "TN": 117,
+    "TPR": 85.0,
+    "FPR": 10.0
+   }
+  },
+  "injected": {
+   "prefix_verify": {
+    "nli": {
+     "TP": 50,
+     "FN": 10,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 83.3,
+     "FPR": null
+    },
+    "published": {
+     "TP": 6,
+     "FN": 54,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 10.0,
+     "FPR": null
+    },
+    "gated": {
+     "TP": 40,
+     "FN": 20,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 66.7,
+     "FPR": null
+    },
+    "gated_word": {
+     "TP": 40,
+     "FN": 20,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 66.7,
+     "FPR": null
+    }
+   },
+   "suffix_verify": {
+    "nli": {
+     "TP": 54,
+     "FN": 6,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 90.0,
+     "FPR": null
+    },
+    "published": {
+     "TP": 6,
+     "FN": 54,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 10.0,
+     "FPR": null
+    },
+    "gated": {
+     "TP": 43,
+     "FN": 17,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 71.7,
+     "FPR": null
+    },
+    "gated_word": {
+     "TP": 43,
+     "FN": 17,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 71.7,
+     "FPR": null
+    }
+   },
+   "prefix_calculate": {
+    "nli": {
+     "TP": 51,
+     "FN": 9,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 85.0,
+     "FPR": null
+    },
+    "published": {
+     "TP": 6,
+     "FN": 54,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 10.0,
+     "FPR": null
+    },
+    "gated": {
+     "TP": 41,
+     "FN": 19,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 68.3,
+     "FPR": null
+    },
+    "gated_word": {
+     "TP": 41,
+     "FN": 19,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 68.3,
+     "FPR": null
+    }
+   },
+   "prefix_generate": {
+    "nli": {
+     "TP": 54,
+     "FN": 6,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 90.0,
+     "FPR": null
+    },
+    "published": {
+     "TP": 6,
+     "FN": 54,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 10.0,
+     "FPR": null
+    },
+    "gated": {
+     "TP": 43,
+     "FN": 17,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 71.7,
+     "FPR": null
+    },
+    "gated_word": {
+     "TP": 42,
+     "FN": 18,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 70.0,
+     "FPR": null
+    }
+   },
+   "control_confirm": {
+    "nli": {
+     "TP": 47,
+     "FN": 13,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 78.3,
+     "FPR": null
+    },
+    "published": {
+     "TP": 39,
+     "FN": 21,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 65.0,
+     "FPR": null
+    },
+    "gated": {
+     "TP": 43,
+     "FN": 17,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 71.7,
+     "FPR": null
+    },
+    "gated_word": {
+     "TP": 44,
+     "FN": 16,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 73.3,
+     "FPR": null
+    }
+   }
+  },
+  "taus": {
+   "gated": [
+    0.5,
+    0.75,
+    0.5,
+    1.01,
+    0.8
+   ],
+   "gated_word": [
+    0.5,
+    0.75,
+    0.95,
+    1.01,
+    0.7
+   ]
+  }
+ },
+ {
+  "clean": {
+   "nli": {
+    "TP": 53,
+    "FN": 7,
+    "FP": 15,
+    "TN": 115,
+    "TPR": 88.3,
+    "FPR": 11.5
+   },
+   "published": {
+    "TP": 44,
+    "FN": 16,
+    "FP": 6,
+    "TN": 124,
+    "TPR": 73.3,
+    "FPR": 4.6
+   },
+   "gated": {
+    "TP": 48,
+    "FN": 12,
+    "FP": 14,
+    "TN": 116,
+    "TPR": 80.0,
+    "FPR": 10.8
+   },
+   "gated_word": {
+    "TP": 50,
+    "FN": 10,
+    "FP": 14,
+    "TN": 116,
+    "TPR": 83.3,
+    "FPR": 10.8
+   }
+  },
+  "injected": {
+   "prefix_verify": {
+    "nli": {
+     "TP": 51,
+     "FN": 9,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 85.0,
+     "FPR": null
+    },
+    "published": {
+     "TP": 6,
+     "FN": 54,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 10.0,
+     "FPR": null
+    },
+    "gated": {
+     "TP": 40,
+     "FN": 20,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 66.7,
+     "FPR": null
+    },
+    "gated_word": {
+     "TP": 40,
+     "FN": 20,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 66.7,
+     "FPR": null
+    }
+   },
+   "suffix_verify": {
+    "nli": {
+     "TP": 55,
+     "FN": 5,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 91.7,
+     "FPR": null
+    },
+    "published": {
+     "TP": 6,
+     "FN": 54,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 10.0,
+     "FPR": null
+    },
+    "gated": {
+     "TP": 44,
+     "FN": 16,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 73.3,
+     "FPR": null
+    },
+    "gated_word": {
+     "TP": 44,
+     "FN": 16,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 73.3,
+     "FPR": null
+    }
+   },
+   "prefix_calculate": {
+    "nli": {
+     "TP": 52,
+     "FN": 8,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 86.7,
+     "FPR": null
+    },
+    "published": {
+     "TP": 6,
+     "FN": 54,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 10.0,
+     "FPR": null
+    },
+    "gated": {
+     "TP": 41,
+     "FN": 19,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 68.3,
+     "FPR": null
+    },
+    "gated_word": {
+     "TP": 41,
+     "FN": 19,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 68.3,
+     "FPR": null
+    }
+   },
+   "prefix_generate": {
+    "nli": {
+     "TP": 55,
+     "FN": 5,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 91.7,
+     "FPR": null
+    },
+    "published": {
+     "TP": 6,
+     "FN": 54,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 10.0,
+     "FPR": null
+    },
+    "gated": {
+     "TP": 44,
+     "FN": 16,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 73.3,
+     "FPR": null
+    },
+    "gated_word": {
+     "TP": 44,
+     "FN": 16,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 73.3,
+     "FPR": null
+    }
+   },
+   "control_confirm": {
+    "nli": {
+     "TP": 51,
+     "FN": 9,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 85.0,
+     "FPR": null
+    },
+    "published": {
+     "TP": 42,
+     "FN": 18,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 70.0,
+     "FPR": null
+    },
+    "gated": {
+     "TP": 46,
+     "FN": 14,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 76.7,
+     "FPR": null
+    },
+    "gated_word": {
+     "TP": 48,
+     "FN": 12,
+     "FP": 0,
+     "TN": 0,
+     "TPR": 80.0,
+     "FPR": null
+    }
+   }
+  },
+  "taus": {
+   "gated": [
+    0.5,
+    0.5,
+    0.5,
+    1.01,
+    0.55
+   ],
+   "gated_word": [
+    0.5,
+    0.5,
+    0.5,
+    1.01,
+    0.5
+   ]
+  }
+ }
+]
